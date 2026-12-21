@@ -1,2 +1,0 @@
-# Exclude legacy Hortonworks Python scripts from GitHub language statistics
-scripts/hortonworks/*.py linguist-detectable=false

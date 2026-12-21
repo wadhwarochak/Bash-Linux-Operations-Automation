@@ -1,45 +1,63 @@
 <p align="center">
-  <img src="assets/images/project-logo.png"
-       alt="Bash Linux Operations Automation"
-       width="100%">
+  <img src="assets/images/project-logo.png" alt="Bash Linux Operations Automation" width="100%">
 </p>
 
 <h1 align="center">Bash Linux Operations Automation</h1>
 
 <p align="center">
-  Linux System Administration | Bash Scripting | AWS EC2 | Operations Automation
+  <b>Automating Linux System Administration, Monitoring and Operational Tasks Using Bash Scripting</b>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Linux-blue?style=flat-square&logo=linux&logoColor=white">
+  <img src="https://img.shields.io/badge/Scripting-Bash-green?style=flat-square&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/Cloud-AWS-orange?style=flat-square&logo=amazonaws&logoColor=white">
+  <img src="https://img.shields.io/badge/Environment-Amazon%20Linux%202023-232F3E?style=flat-square&logo=amazonaws&logoColor=white">
+  <img src="https://img.shields.io/badge/Status-In%20Progress-yellow?style=flat-square">
 </p>
 
 ---
 
 ## 1. About the Project
 
-This project focuses on automating common Linux system administration and operational tasks using Bash scripting.
+**Bash Linux Operations Automation** is a hands-on project focused on automating routine Linux system administration and operational activities using Bash scripting.
 
-The implementation is performed on an Amazon Linux 2023 EC2 instance, with an emphasis on practical Linux operations, monitoring, automation, and scripting.
+The project aims to build a collection of reusable automation scripts for system monitoring, process management, log analysis, disk management, backup operations and other day-to-day Linux administration tasks.
+
+The scripts will be developed and tested in a Linux environment, with practical implementation on AWS EC2 using Amazon Linux 2023.
+
+The goal is to develop practical Linux administration and automation skills through real-world operational scenarios.
 
 ## 2. Project Objectives
 
-- Automate routine Linux administration tasks.
-- Monitor system health and resource utilization.
-- Monitor running processes and system services.
-- Analyze and manage system logs.
-- Automate disk cleanup and backup activities.
-- Schedule recurring tasks using Cron.
-- Develop reusable Bash scripts with logging and configuration.
+- Automate repetitive Linux system administration tasks.
+- Monitor system resources such as CPU, memory and disk utilization.
+- Monitor processes and important system services.
+- Automate log monitoring and analysis.
+- Identify and manage disk space and storage usage.
+- Automate backup and routine maintenance activities.
+- Implement scheduled automation using Cron.
+- Generate meaningful operational reports.
+- Develop reusable, modular and maintainable Bash scripts.
+- Gain practical experience with Linux operations on AWS EC2.
 
 ## 3. Technology Stack
 
-| Technology | Purpose |
+| Category | Technology |
 |---|---|
-| Amazon Linux 2023 | Operating system |
-| AWS EC2 | Cloud infrastructure |
-| Bash | Automation scripting |
-| Git & GitHub | Version control |
-| Cron | Scheduled execution |
-| Linux utilities | System monitoring and administration |
+| Operating System | Amazon Linux 2023 |
+| Scripting Language | Bash / Shell Scripting |
+| Cloud Platform | Amazon Web Services (AWS) |
+| Compute | Amazon EC2 |
+| Scheduling | Cron |
+| Version Control | Git |
+| Source Code Management | GitHub |
+| Utilities | Linux CLI, grep, awk, sed, find, curl, jq |
+| Legacy Scripts | Python |
 
-## 4. Repository Structure
+## 4. Current Repository Structure
+
+The repository is currently maintained as a simplified project foundation.
 
 ```text
 Bash-Linux-Operations-Automation/
@@ -48,130 +66,10 @@ Bash-Linux-Operations-Automation/
 │   └── images/
 │       └── project-logo.png
 │
-├── config/
-│   └── monitoring.conf
-│
-├── documentation/
-│   └── hortonworks_scripts.md
-│
-├── logs/
-│
-├── reports/
-│
-├── scripts/
-│   ├── health/
-│   │   └── system_health_check.sh
-│   │
+├── legacy/
 │   └── hortonworks/
-│       ├── CleanLocal.py
 │       ├── CleanHDFS.py
-│       └── README.md
+│       └── CleanLocal.py
 │
-├── .gitignore
 └── README.md
-```
 
-## 5. Implemented Modules
-
-### Module 1: Linux System Health Monitoring
-
-**Status: Completed**
-
-Automated monitoring of the EC2 instance's system resources.
-
-**Features**
-
-- CPU utilization monitoring.
-- Memory utilization monitoring.
-- Root disk utilization monitoring.
-- Configurable warning and critical thresholds.
-- Overall system health status.
-- Timestamped monitoring reports.
-- Historical monitoring logs.
-- Automated execution using Cron.
-
-**Monitoring Thresholds**
-
-| Resource | Warning | Critical |
-|---|---:|---:|
-| CPU | 70% | 90% |
-| Memory | 70% | 90% |
-| Disk | 75% | 90% |
-
-Thresholds are maintained in `config/monitoring.conf`.
-
-**Execute the script**
-
-```bash
-./scripts/health/system_health_check.sh
-```
-
-**Automated Scheduling**
-
-The script is scheduled to execute every five minutes using Cron.
-
-```cron
-*/5 * * * * /home/ec2-user/Bash-Linux-Operations-Automation/scripts/health/system_health_check.sh
-```
-
-**Generated Outputs**
-
-- `logs/system_health.log` – Historical monitoring summary.
-- `reports/` – Timestamped system health reports.
-
-### Module 2: Hortonworks Cleanup Scripts
-
-**Status: Existing Scripts Included**
-
-This module contains two Python scripts previously developed for Hortonworks environment maintenance.
-
-| Script | Purpose |
-|---|---|
-| CleanLocal.py | Cleanup of old local Hadoop ecosystem logs |
-| CleanHDFS.py | Cleanup of selected HDFS application and audit data |
-
-These scripts are retained as part of the project.
-
-**Important:** These scripts perform destructive cleanup operations and require the appropriate Hortonworks environment, permissions, and dependencies. They have not been executed on the current EC2 instance.
-
-## 6. Project Roadmap
-
-| Module | Description | Status |
-|---|---|---|
-| 1 | Linux System Health Monitoring | Completed |
-| 2 | Hortonworks Cleanup Scripts | Included |
-| 3 | Process Monitoring Automation | Planned |
-| 4 | Log Monitoring Automation | Planned |
-| 5 | Disk Cleanup Automation | Planned |
-| 6 | Backup Automation | Planned |
-| 7 | Application Monitoring | Planned |
-| 8 | Advanced Scheduling and Reporting | Planned |
-
-## 7. Learning Outcomes
-
-Through this project, the following practical skills are developed:
-
-- Linux command-line operations.
-- Bash scripting and automation.
-- CPU, memory, and disk monitoring.
-- Linux process and service management.
-- Cron-based task scheduling.
-- Log management and reporting.
-- AWS EC2 administration.
-- Git-based version control.
-
-## 8. Project Information
-
-**Repository:** Bash-Linux-Operations-Automation
-
-**Platform:** AWS EC2 – Amazon Linux 2023
-
-**Language:** Bash and Python
-
-**GitHub:** https://github.com/wadhwarochak/Bash-Linux-Operations-Automation
-
----
-
-<p align="center">
-  Built to practice Linux operations and real-world automation.
-</p>
