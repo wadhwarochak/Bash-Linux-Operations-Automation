@@ -1,0 +1,24 @@
+# Local configuration
+config/ops.conf
+
+# Runtime data
+state/*
+logs/*
+
+# Preserve directory structure
+!state/.gitkeep
+!logs/.gitkeep
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment and temporary files
+.env
+.env.local
+*.tmp
+*.bak
+
+# Backup archives
+*.tar.gz
+*.zip
